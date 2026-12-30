@@ -1,0 +1,19 @@
+name: input
+on: 
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: 'Target deployment environment'
+        required: true
+        type: choice
+        default: 'staging'
+        options:
+          - staging
+          - production
+
+jobs:
+  testinput:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "environment ${{inputs.environment}}"
+  
