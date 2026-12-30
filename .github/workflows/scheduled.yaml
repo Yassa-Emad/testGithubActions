@@ -1,0 +1,11 @@
+name: scheduled
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+jobs:
+  testScheduled:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "$(date)"
