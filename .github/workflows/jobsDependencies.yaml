@@ -8,13 +8,13 @@ jobs:
     steps:
       - run: echo "${{github.job}}"
   job2:
-    runs-on: ubunutu-latest
+    runs-on: ubuntu-latest
     needs: [job1]
     steps:
       - shell: python
         run: print("Hello,${{github.job}}")
   job3:
-    runs-on: ubunutu-latest
+    runs-on: ubuntu-latest
     needs: [job1]
     steps:
       - shell: python
